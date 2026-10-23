@@ -40,7 +40,9 @@ Life's too short to debug—just comment it out and call it a **feature!** 😜�
     <summary>
         GitSince:
     </summary>
-    <img src="https://git-since.vercel.app/api/badge?user=nuhmanpk&theme=dark&style=gradient&width=750&height=300&emojiPosition=right" alt="GitSince badge" />
+    <a href="https://github.com/nuhmanpk">
+       <img src="https://git-since.vercel.app/api/badge?user=nuhmanpk&amp;type=timeline" alt="GitSince timeline for @nuhmanpk" />
+   </a>
 </details>
 
 
