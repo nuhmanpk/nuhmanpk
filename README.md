@@ -5,16 +5,22 @@
   <a href="https://github.com/sponsors/nuhmanpk"><img src="https://img.shields.io/badge/sponsor-%E2%9D%A4-ff69b4?style=flat-square&labelColor=161b22" /></a>
 </p>
 
-<!-- ░░░ TERMINAL ░░░ -->
+<!-- ░░░ LIVE ░░░ -->
 <p align="center">
-  <img src="./assests/terminal.svg" alt="terminal intro" width="100%" />
+  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-streak.svg" alt="contribution streak and snake" width="100%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-rpg.svg" alt="Nuhman PK character card" width="100%" /></a>
+  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-wrapped.svg" alt="my year in review" width="100%" /></a>
 </p>
 
 ---
+
+### `> cat ./now.md`
+
+<p align="center">
+  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-currently.svg" alt="currently fine-tuning LLMs, learning RLHF and distributed training, listening to retro Malayalam feel-good songs" width="100%" /></a>
+</p>
 
 ### `> ls ./toolbox`
 
@@ -27,12 +33,21 @@
 ### `> git log --stats`
 
 <p align="center">
-  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-orbit.svg" alt="language orbit" width="100%" /></a>
+  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-langs-donut.svg" alt="most used languages" width="100%" /></a>
+</p>
+
+<p align="center">
   <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-repos.svg" alt="top repositories" width="100%" /></a>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=nuhmanpk&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideNums=e6edf3&sideLabels=8b949e&dates=8b949e&stroke=30363d" />
+  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-achievements.svg" alt="achievements" width="100%" /></a>
+</p>
+
+### `> cat ./goals.todo`
+
+<p align="center">
+  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-goals.svg" alt="goals progress" width="100%" /></a>
 </p>
 
 <details>
@@ -60,7 +75,7 @@
 ### `> ping nuhman`
 
 <p align="center">
-  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-follow.svg" alt="follow me" width="60%" /></a>
+  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-links.svg" alt="find me everywhere" width="100%" /></a>
 </p>
 
 <p align="center">
@@ -76,5 +91,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-thanks.svg" alt="thanks for stopping by" width="100%" /></a>
+  <a href="https://nuhmanpk.github.io/livatar/readme/"><img src="./assests/livatar-visitors.svg" alt="thanks for visiting" width="100%" /></a>
 </p>
+
+<p align="center"><sub>Animated cards made with <a href="https://nuhmanpk.github.io/livatar/readme/">livatar README studio</a>.</sub></p>
