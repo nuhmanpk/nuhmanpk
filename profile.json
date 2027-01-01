@@ -1,0 +1,30 @@
+{
+  "delivery": "git push",
+  "working": "Fine-tuning LLMs with LoRA",
+  "learning": "RLHF, DPO & distributed training",
+  "listening": "Retro Malayalam feel-good songs",
+  "featured": [
+    "awesome-web-hosting",
+    "WebScrapper",
+    "YoutubeTags",
+    "HandWriting-Bot"
+  ],
+  "palette": "backwater",
+  "stars": 1000,
+  "followers": 500,
+  "streak": 30,
+  "workingQueue": [
+    "Teaching Mozhi to speak Malayalam",
+    "Animating the Livatar crew",
+    "Building tools for VS Code",
+    "Packaging Python libraries",
+    "Training tiny language models"
+  ],
+  "learningQueue": [
+    "Speech synthesis in Malayalam",
+    "Training with preference data",
+    "How SVG motion paths work",
+    "Running small models in a browser",
+    "Evaluating fine-tuned models"
+  ]
+}

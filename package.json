@@ -1,0 +1,26 @@
+{
+  "name": "nuhmanpk-readme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsx src/build.tsx",
+    "refresh": "tsx src/build.tsx --refresh",
+    "preview": "node preview/server.mjs",
+    "test": "tsc --noEmit && tsx --test src/*.test.mjs src/*.test.tsx"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.18"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "prettier": "^3.10.3",
+    "marked": "^18.4.5",
+    "github-markdown-css": "^5.9.0"
+  }
+}

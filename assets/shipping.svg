@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="322" viewBox="0 0 1000 322" role="img"><title>Shipping open source</title><style>
+ text {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+ .sc-blink,.twinkle,.spin,.reverse{transform-box:fill-box;transform-origin:center}
+ .sc-blink{animation:blink 4.7s infinite}
+ @keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.08)}}
+ .sc-wave{animation:wave 3.6s infinite}
+ @keyframes wave{0%,45%,100%{transform:rotate(0)}8%,24%,40%{transform:rotate(11deg)}16%,32%{transform:rotate(-12deg)}}
+ .sc-type{animation:type .36s ease-in-out infinite alternate}
+ @keyframes type{to{transform:rotate(8deg)}}
+ .sc-steam{animation:steam 2.4s infinite}
+ @keyframes steam{0%,100%{opacity:0}40%{opacity:.8}100%{transform:translate(5px,-12px)}}
+ .twinkle{animation:twinkle 2s infinite alternate ease-in-out}
+ @keyframes twinkle{to{transform:scale(.55) rotate(38deg)}}
+ .spin{animation:spin 4s linear infinite}
+ .reverse{animation:spin 5s linear infinite reverse}
+ @keyframes spin{to{transform:rotate(360deg)}}
+ .bob{animation:bob 1.9s ease-in-out infinite alternate}
+ @keyframes bob{to{transform:translateY(-6px)}}
+ 
+        .belt {
+          animation: belt 1.3s linear infinite;
+        }
+        @keyframes belt {
+          to {
+            stroke-dashoffset: -44;
+          }
+        }
+        .line {
+          animation: sort 16s cubic-bezier(0.45, 0, 0.26, 1) infinite;
+        }
+        @keyframes sort {
+          0%,
+          12% {
+            transform: translateX(0);
+          }
+          25%,
+          37% {
+            transform: translateX(189px);
+          }
+          50%,
+          62% {
+            transform: translateX(378px);
+          }
+          75%,
+          87% {
+            transform: translateX(567px);
+          }
+          100% {
+            transform: translateX(756px);
+          }
+        }
+        .package {
+          animation: stamp 4s ease-in-out infinite;
+          transform-box: fill-box;
+          transform-origin: bottom;
+        }
+        @keyframes stamp {
+          0%,
+          25%,
+          100% {
+            transform: none;
+          }
+          6% {
+            transform: translateY(-9px) rotate(-2deg);
+          }
+          12% {
+            transform: scaleY(0.95);
+          }
+        }
+        .tape {
+          animation: tape 4s ease-out infinite;
+          transform-box: fill-box;
+          transform-origin: center top;
+        }
+        @keyframes tape {
+          0% {
+            transform: scaleY(0);
+          }
+          12%,
+          96% {
+            transform: scaleY(1);
+          }
+          100% {
+            transform: scaleY(0);
+          }
+        }
+        .arms {
+          animation: drop 4s ease-in-out infinite;
+        }
+        @keyframes drop {
+          0%,
+          12% {
+            transform: translateY(0);
+          }
+          25%,
+          79% {
+            transform: translateY(-53px);
+          }
+          100% {
+            transform: translateY(0);
+          }
+        }
+        .flicker {
+          animation: flash 2s alternate infinite;
+        }
+        @keyframes flash {
+          to {
+            fill: #e3a92b;
+          }
+        }
+      
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ </style><rect width="1000" height="322" fill="#e7ece8" rx="18"></rect><g fill="none" stroke="#16302a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M38 290H960M157 252v38m14-38v38m664-38v38m14-38v38"></path><rect x="107" y="215" width="781" height="44" rx="22" fill="#f2f5f1"></rect><path class="belt" d="M137 223H859" stroke-width="3" stroke-dasharray="18 26"></path><g transform="translate(133 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(176 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(219 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(262 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(305 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(348 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(391 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(434 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(477 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(520 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(563 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(606 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(649 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(692 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(735 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(778 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(821 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><g transform="translate(864 239)"><g class="spin"><circle r="11" fill="#badfc9"></circle><path d="M-7 0H7M0-7V7" stroke-width="1.7"></path></g></g><clipPath id="conveyor"><rect x="120" y="86" width="756" height="132"></rect></clipPath><g clip-path="url(#conveyor)"><g class="line"><g transform="translate(-630 109)"><g class="package" style="animation-delay:0s"><rect y="0" width="177" height="104" rx="6" fill="#c5dfed"></rect><path d="M1 19h175"></path><rect class="tape" x="75" width="26" height="25" fill="#f2f5f1" stroke-width="1.5"></rect><text x="88" y="51" font-size="14" font-weight="750" text-anchor="middle" fill="#16302a" stroke="none">awesome-web-hosting</text><path d="M16 63h145" opacity=".45" stroke-width="1.4"></path><text x="88" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#16302a" stroke="none">268 stars · 77 forks</text></g></g><g transform="translate(-441 109)"><g class="package" style="animation-delay:-0.17s"><rect y="0" width="177" height="104" rx="6" fill="#f9d4bd"></rect><path d="M1 19h175"></path><rect class="tape" x="75" width="26" height="25" fill="#f2f5f1" stroke-width="1.5"></rect><text x="88" y="51" font-size="21" font-weight="750" text-anchor="middle" fill="#16302a" stroke="none">WebScrapper</text><path d="M16 63h145" opacity=".45" stroke-width="1.4"></path><text x="88" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#16302a" stroke="none">219 stars · 115 forks</text></g></g><g transform="translate(-252 109)"><g class="package" style="animation-delay:-0.34s"><rect y="0" width="177" height="104" rx="6" fill="#ffebb4"></rect><path d="M1 19h175"></path><rect class="tape" x="75" width="26" height="25" fill="#f2f5f1" stroke-width="1.5"></rect><text x="88" y="51" font-size="21" font-weight="750" text-anchor="middle" fill="#16302a" stroke="none">YoutubeTags</text><path d="M16 63h145" opacity=".45" stroke-width="1.4"></path><text x="88" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#16302a" stroke="none">47 stars · 16 forks</text></g></g><g transform="translate(-63 109)"><g class="package" style="animation-delay:-0.51s"><rect y="0" width="177" height="104" rx="6" fill="#badfc9"></rect><path d="M1 19h175"></path><rect class="tape" x="75" width="26" height="25" fill="#f2f5f1" stroke-width="1.5"></rect><text x="88" y="51" font-size="18" font-weight="750" text-anchor="middle" fill="#16302a" stroke="none">HandWriting-Bot</text><path d="M16 63h145" opacity=".45" stroke-width="1.4"></path><text x="88" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#16302a" stroke="none">27 stars · 24 forks</text></g></g><g transform="translate(126 109)"><g class="package" style="animation-delay:0s"><rect y="0" width="177" height="104" rx="6" fill="#c5dfed"></rect><path d="M1 19h175"></path><rect class="tape" x="75" width="26" height="25" fill="#f2f5f1" stroke-width="1.5"></rect><text x="88" y="51" font-size="14" font-weight="750" text-anchor="middle" fill="#16302a" stroke="none">awesome-web-hosting</text><path d="M16 63h145" opacity=".45" stroke-width="1.4"></path><text x="88" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#16302a" stroke="none">268 stars · 77 forks</text></g></g><g transform="translate(315 109)"><g class="package" style="animation-delay:-0.17s"><rect y="0" width="177" height="104" rx="6" fill="#f9d4bd"></rect><path d="M1 19h175"></path><rect class="tape" x="75" width="26" height="25" fill="#f2f5f1" stroke-width="1.5"></rect><text x="88" y="51" font-size="21" font-weight="750" text-anchor="middle" fill="#16302a" stroke="none">WebScrapper</text><path d="M16 63h145" opacity=".45" stroke-width="1.4"></path><text x="88" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#16302a" stroke="none">219 stars · 115 forks</text></g></g><g transform="translate(504 109)"><g class="package" style="animation-delay:-0.34s"><rect y="0" width="177" height="104" rx="6" fill="#ffebb4"></rect><path d="M1 19h175"></path><rect class="tape" x="75" width="26" height="25" fill="#f2f5f1" stroke-width="1.5"></rect><text x="88" y="51" font-size="21" font-weight="750" text-anchor="middle" fill="#16302a" stroke="none">YoutubeTags</text><path d="M16 63h145" opacity=".45" stroke-width="1.4"></path><text x="88" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#16302a" stroke="none">47 stars · 16 forks</text></g></g><g transform="translate(693 109)"><g class="package" style="animation-delay:-0.51s"><rect y="0" width="177" height="104" rx="6" fill="#badfc9"></rect><path d="M1 19h175"></path><rect class="tape" x="75" width="26" height="25" fill="#f2f5f1" stroke-width="1.5"></rect><text x="88" y="51" font-size="18" font-weight="750" text-anchor="middle" fill="#16302a" stroke="none">HandWriting-Bot</text><path d="M16 63h145" opacity=".45" stroke-width="1.4"></path><text x="88" y="87" font-size="15" font-weight="600" text-anchor="middle" fill="#16302a" stroke="none">27 stars · 24 forks</text></g></g></g></g><g transform="translate(214 0)"><g class="arms"><path d="M-7-25V95H7V-25" fill="#c5dfed"></path><rect x="-28" y="88" width="56" height="20" rx="6" fill="#e3a92b"></rect><path d="M-18 93l-7 9m20-9-7 9m20-9-7 9m20-9-7 9" stroke-width="4"></path></g><rect x="-31" y="0" width="62" height="27" rx="5" fill="#badfc9"></rect><circle cx="0" cy="14" r="5" fill="#16302a"></circle></g><g transform="translate(781 0)"><g class="arms"><path d="M-7-25V95H7V-25" fill="#c5dfed"></path><rect x="-28" y="88" width="56" height="20" rx="6" fill="#e3a92b"></rect><path d="M-18 93l-7 9m20-9-7 9m20-9-7 9m20-9-7 9" stroke-width="4"></path></g><rect x="-31" y="0" width="62" height="27" rx="5" fill="#badfc9"></rect><circle cx="0" cy="14" r="5" fill="#16302a"></circle></g><g><g><path d="M60.42 193.26 L72.48 211.83 L91.97 214.57" fill="none" stroke="#16302a" stroke-width="10.086" stroke-linecap="round" stroke-linejoin="round"></path><path d="M60.42 193.26 L72.48 211.83 L91.97 214.57" fill="none" stroke="#f2f5f1" stroke-width="6.396" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="91.97" cy="214.57" r="4.06" fill="#f2f5f1" stroke="#16302a" stroke-width="1.845"></circle></g><g><path d="M59.85 230 L57.88 258.22 L55.99 285.21" fill="none" stroke="#16302a" stroke-width="12.053999999999998" stroke-linecap="round" stroke-linejoin="round"></path><path d="M59.85 230 L57.88 258.22 L55.99 285.21" fill="none" stroke="#16302a" stroke-width="8.363999999999999" stroke-linecap="round" stroke-linejoin="round"></path><path d="M51.69 288.9 C51.07 281.52 63.37 280.9 66.45 287.67 L66.45 288.9 Z" fill="#16302a" stroke="#16302a" stroke-width="1.845" stroke-linejoin="round"></path></g><g><path d="M72.77 230 L74.74 258.22 L76.63 285.21" fill="none" stroke="#16302a" stroke-width="12.053999999999998" stroke-linecap="round" stroke-linejoin="round"></path><path d="M72.77 230 L74.74 258.22 L76.63 285.21" fill="none" stroke="#16302a" stroke-width="8.363999999999999" stroke-linecap="round" stroke-linejoin="round"></path><path d="M72.32 288.9 C71.71 281.52 84.01 280.9 87.09 287.67 L87.09 288.9 Z" fill="#16302a" stroke="#16302a" stroke-width="1.845" stroke-linejoin="round"></path></g><path d="M53.65 194.49 Q69.64 185.88 85.63 194.49 L79.53 231.23 L52.47 231.23 Z" fill="#f2f5f1" stroke="#16302a" stroke-width="1.845" stroke-linejoin="round"></path><path d="M64.72 188.96 Q69.64 194.49 74.56 188.96 M69.64 192.65 L67.82 214.09" fill="none" stroke="#16302a" stroke-width="1.845" stroke-linecap="round"></path><path d="M52.47 226.31 L79.53 226.31 L80.15 232.46 L51.86 232.46 Z" fill="#16302a" stroke="#16302a" stroke-width="1.845" stroke-linejoin="round"></path><path d="M65.95 189.57 L67.49 179.77 M73.33 189.57 L74.87 179.77" stroke="#16302a" stroke-width="1.845"></path><g><path d="M48.48 155.52 C41.13 153.85 41.13 168.88 48.81 167.21" fill="#f2f5f1" stroke="#16302a" stroke-width="1.9196785714285713"></path><path d="M93.88 155.52 C101.23 153.85 101.23 168.88 93.55 167.21" fill="#f2f5f1" stroke="#16302a" stroke-width="1.9196785714285713"></path><circle cx="71.18" cy="158.86" r="23.37" fill="#f2f5f1" stroke="#16302a" stroke-width="1.9196785714285713"></circle><g fill="#16302a"><path d="M47.81 155.52 C47.81 128.81 94.55 128.81 94.55 155.52 C84.53 150.51 57.83 150.51 47.81 155.52 Z"></path><path d="M79.53 152.18 C94.55 148.84 106.24 150.51 107.9 155.52 C97.89 157.19 87.87 156.36 79.53 157.19 Z"></path></g><g class="sc-blink"><circle cx="66.17" cy="160.2" r="2.09" fill="#16302a"></circle><circle cx="81.53" cy="160.2" r="2.09" fill="#16302a"></circle></g><path d="M74.52 162.53 C76.86 165.2 76.19 167.21 72.85 167.21" fill="none" stroke="#16302a" stroke-width="1.6317267857142856" stroke-linecap="round"></path><path d="M69.51 172.21 Q73.85 175.22 78.19 172.21" fill="none" stroke="#16302a" stroke-width="1.7277107142857142" stroke-linecap="round"></path></g><g class="sc-type" style="transform-origin:78.86px 193.26px"><path d="M78.86 193.26 L97.84 204.66 L116.56 198.58" fill="none" stroke="#16302a" stroke-width="10.086" stroke-linecap="round" stroke-linejoin="round"></path><path d="M78.86 193.26 L97.84 204.66 L116.56 198.58" fill="none" stroke="#f2f5f1" stroke-width="6.396" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="116.56" cy="198.58" r="4.06" fill="#f2f5f1" stroke="#16302a" stroke-width="1.845"></circle></g></g><g><g><path d="M937.59 193.26 L936.82 215.39 L928.19 233.08" fill="none" stroke="#16302a" stroke-width="10.086" stroke-linecap="round" stroke-linejoin="round"></path><path d="M937.59 193.26 L936.82 215.39 L928.19 233.08" fill="none" stroke="#dfd5f3" stroke-width="6.396" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="928.19" cy="233.08" r="4.06" fill="#f2f5f1" stroke="#16302a" stroke-width="1.845"></circle></g><g><path d="M938.15 230 L940.12 258.22 L942.01 285.21" fill="none" stroke="#16302a" stroke-width="12.053999999999998" stroke-linecap="round" stroke-linejoin="round"></path><path d="M938.15 230 L940.12 258.22 L942.01 285.21" fill="none" stroke="#16302a" stroke-width="8.363999999999999" stroke-linecap="round" stroke-linejoin="round"></path><path d="M946.32 288.9 C946.93 281.52 934.63 280.9 931.56 287.67 L931.56 288.9 Z" fill="#16302a" stroke="#16302a" stroke-width="1.845" stroke-linejoin="round"></path></g><g><path d="M925.24 230 L923.27 258.22 L921.38 285.21" fill="none" stroke="#16302a" stroke-width="12.053999999999998" stroke-linecap="round" stroke-linejoin="round"></path><path d="M925.24 230 L923.27 258.22 L921.38 285.21" fill="none" stroke="#16302a" stroke-width="8.363999999999999" stroke-linecap="round" stroke-linejoin="round"></path><path d="M925.69 288.9 C926.3 281.52 914 280.9 910.93 287.67 L910.93 288.9 Z" fill="#16302a" stroke="#16302a" stroke-width="1.845" stroke-linejoin="round"></path></g><path d="M912.37 194.49 Q928.36 185.88 944.35 194.49 L945.53 231.23 L918.47 231.23 Z" fill="#dfd5f3" stroke="#16302a" stroke-width="1.845" stroke-linejoin="round"></path><path d="M923.44 188.96 Q928.36 194.49 933.28 188.96 M928.36 192.65 L930.18 214.09" fill="none" stroke="#16302a" stroke-width="1.845" stroke-linecap="round"></path><path d="M918.47 226.31 L945.53 226.31 L946.15 232.46 L917.86 232.46 Z" fill="#16302a" stroke="#16302a" stroke-width="1.845" stroke-linejoin="round"></path><path d="M924.67 189.57 L923.13 179.77 M932.05 189.57 L930.51 179.77" stroke="#16302a" stroke-width="1.845"></path><g><path d="M904.12 155.52 C896.77 153.85 896.77 168.88 904.45 167.21" fill="#f2f5f1" stroke="#16302a" stroke-width="1.9196785714285713"></path><path d="M949.52 155.52 C956.87 153.85 956.87 168.88 949.19 167.21" fill="#f2f5f1" stroke="#16302a" stroke-width="1.9196785714285713"></path><circle cx="926.82" cy="158.86" r="23.37" fill="#f2f5f1" stroke="#16302a" stroke-width="1.9196785714285713"></circle><path d="M921.81 137.99 C918.47 125.47 925.15 115.46 929.32 110.45 C932.66 118.8 935.17 128.81 932.16 137.99 C928.49 136.16 925.15 136.16 921.81 137.99 Z" fill="#16302a"></path><g class="sc-blink"><circle cx="916.47" cy="160.2" r="2.09" fill="#16302a"></circle><circle cx="931.83" cy="160.2" r="2.09" fill="#16302a"></circle></g><path d="M924.82 162.53 C927.15 165.2 926.49 167.21 923.15 167.21" fill="none" stroke="#16302a" stroke-width="1.6317267857142856" stroke-linecap="round"></path><path d="M919.81 172.21 Q924.15 175.22 928.49 172.21" fill="none" stroke="#16302a" stroke-width="1.7277107142857142" stroke-linecap="round"></path></g><g><path d="M919.14 193.26 L898.91 202.27 L880.79 194.58" fill="none" stroke="#16302a" stroke-width="10.086" stroke-linecap="round" stroke-linejoin="round"></path><path d="M919.14 193.26 L898.91 202.27 L880.79 194.58" fill="none" stroke="#dfd5f3" stroke-width="6.396" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="880.79" cy="194.58" r="4.06" fill="#f2f5f1" stroke="#16302a" stroke-width="1.845"></circle></g></g><g transform="translate(286 56)"><path d="M-40 0H-9m430 0h29" stroke-dasharray="8 8"></path><rect width="412" y="-26" height="49" rx="23" fill="#f2f5f1"></rect><circle cx="31" r="9" class="flicker" fill="#badfc9"></circle><text x="222" y="7" font-size="21" font-weight="700" text-anchor="middle" fill="#16302a" stroke="none">Packed and shipped</text></g><g transform="translate(119 74)"><path class="twinkle" d="M0 -10 Q1 -1 10 0 Q1 1 0 10 Q-1 1 -10 0 Q-1 -1 0 -10Z" fill="#e3a92b" stroke-width="1.8"></path></g><g transform="translate(878 53)"><path class="twinkle" d="M0 -13 Q1 -1 13 0 Q1 1 0 13 Q-1 1 -13 0 Q-1 -1 0 -13Z" fill="#e3a92b" stroke-width="1.8"></path></g></g></svg>

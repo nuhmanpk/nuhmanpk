@@ -1,0 +1,82 @@
+name: Update profile
+on:
+  schedule:
+    - cron: "17 0 1,15 * *" # 5:47 AM IST on the 1st and 15th
+  push:
+    branches: [main]
+    paths:
+      - "profile.json"
+      - "src/**"
+      - "package*.json"
+      - ".github/workflows/profile.yml"
+  workflow_dispatch:
+    inputs:
+      delivery:
+        description: "Auto-rickshaw sign (up to 10 ASCII characters)"
+        type: string
+      working:
+        description: "Building • separate tasks with | (up to 9, 42 characters each)"
+        type: string
+      learning:
+        description: "Learning • separate tasks with | (up to 9, 42 characters each)"
+        type: string
+      listening:
+        description: "Listening to (up to 42 characters)"
+        type: string
+      featured:
+        description: "Four public repository names, separated by commas (exclude forks)"
+        type: string
+      palette:
+        description: "Scene colors"
+        type: choice
+        default: keep
+        options:
+          - keep
+          - backwater
+          - sunset
+          - lavender
+      stars:
+        description: "Star goal"
+        type: string
+      followers:
+        description: "Follower goal"
+        type: string
+      streak:
+        description: "Contribution streak goal in days"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - name: Fetch GitHub activity and render the crew
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_INPUTS: ${{ toJSON(github.event.inputs) }}
+        run: npm run refresh
+      - name: Save updated settings, artwork and links
+        run: |
+          git add -- README.md assets profile.json data/github.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh profile artwork and activity"
+          git push origin HEAD:main

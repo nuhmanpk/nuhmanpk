@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>README crew · Nuhman PK</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        color: #16302a;
+        background: #f7f9f6;
+        font:
+          16px system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1060px;
+        margin: auto;
+        padding: 24px 26px 40px;
+      }
+      header,
+      nav,
+      .deck,
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+      header,
+      .row {
+        justify-content: space-between;
+      }
+      header {
+        margin: 4px 0 26px;
+      }
+      header > a {
+        font:
+          600 14px ui-monospace,
+          monospace;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      header > a:hover {
+        text-decoration: underline;
+      }
+      nav {
+        padding: 4px;
+        background: #e4ebe6;
+        gap: 4px;
+        border-radius: 12px;
+      }
+      nav a {
+        padding: 8px 15px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 600;
+      }
+      nav a[aria-current] {
+        background: white;
+        box-shadow: 0 1px 3px #16302a21;
+      }
+      object {
+        display: block;
+        width: 100%;
+        aspect-ratio: 1000/438;
+        background: #e7ece8;
+        border-radius: 18px;
+        overflow: hidden;
+      }
+      h1 {
+        margin: 6px 0 0;
+        font-size: clamp(22px, 3vw, 32px);
+        letter-spacing: -0.04em;
+      }
+      p {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.6;
+      }
+      small,
+      output {
+        font:
+          600 13px ui-monospace,
+          monospace;
+        color: #526b63;
+      }
+      .row {
+        margin: 22px 0 10px;
+      }
+      .deck {
+        flex-wrap: wrap;
+      }
+      button,
+      select {
+        min-height: 42px;
+        background: white;
+        color: #16302a;
+        border: 1px solid #a4b9ac;
+        border-radius: 9px;
+        padding: 6px 14px;
+        cursor: pointer;
+        font: 600 14px system-ui;
+      }
+      button:hover,
+      select:hover {
+        background: #f9eabb;
+      }
+      #toggle {
+        background: #16302a;
+        color: white;
+        min-width: 88px;
+      }
+      #random {
+        background: #f7d581;
+        border-color: #e6b244;
+      }
+      select {
+        margin-left: auto;
+        max-width: 100%;
+      }
+      input[type="range"] {
+        width: 100%;
+        cursor: pointer;
+        accent-color: #1c6651;
+        margin: 10px 0 18px;
+      }
+      [hidden] {
+        display: none;
+      }
+      @media (max-width: 680px) {
+        main {
+          padding: 16px 10px;
+        }
+        nav a {
+          padding: 7px 8px;
+          font-size: 13px;
+        }
+        header > a {
+          font-size: 12px;
+        }
+        .deck {
+          gap: 6px;
+        }
+        button {
+          padding: 6px 9px;
+          font-size: 13px;
+        }
+        select {
+          margin: 6px 0 0;
+          width: 100%;
+        }
+        .row {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        h1 {
+          margin-top: 3px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <a href="/">&larr; README.md</a>
+        <nav><a href="/show" id="main">The crew</a><a href="/show?scene=desk" id="desk">At my desk</a></nav>
+      </header>
+      <object id="film" type="image/svg+xml" aria-label="Animated README"></object>
+      <div class="row">
+        <div>
+          <small id="counter">NUHMANPK / README</small>
+          <h1 id="title">The README crew</h1>
+        </div>
+        <output id="time" for="scrub"></output>
+      </div>
+      <div id="controls" hidden>
+        <input type="range" id="scrub" min="0" step=".01" value="0" aria-label="Playback position" />
+        <div class="deck">
+          <button id="toggle">Pause</button><button id="prev">Previous</button><button id="next">Next</button
+          ><button id="random">Surprise me</button>
+          <select id="picker" aria-label="Jump to a story"></select>
+        </div>
+      </div>
+      <p id="note"></p>
+    </main>
+    <script>
+      const params = new URLSearchParams(location.search),
+        desk = params.get("scene") === "desk";
+      const el = (id) => document.getElementById(id),
+        film = el("film");
+      el(desk ? "desk" : "main").setAttribute("aria-current", "page");
+      if (desk) film.style.aspectRatio = "1000 / 308";
+      film.addEventListener("load", () => {
+        const doc = film.contentDocument;
+        const svg = doc.documentElement;
+        svg.setAttribute("width", "100%");
+        svg.setAttribute("height", "100%");
+        const anim = doc.getAnimations();
+        if (!anim.length) {
+          el("note").textContent = "Motion is reduced on this device. Showing the still artwork.";
+          return;
+        }
+        const show = JSON.parse(doc.getElementById("show").textContent);
+        const { seconds, frames, stories } = show;
+        const clock = anim.find((a) => a.animationName === (desk ? "workingwipe" : "show-pounce"));
+        const length = desk ? show.length : seconds * frames.length;
+        const picker = el("picker"),
+          scrub = el("scrub");
+        const times = desk ? show.times : frames.map((_, i) => i * seconds);
+        if (desk) {
+          el("title").textContent = "At my desk";
+          picker.hidden = true;
+        } else for (const [key, name] of Object.entries(stories)) picker.add(new Option(name, key));
+        el("controls").hidden = false;
+        scrub.max = length;
+        let playing = true,
+          index = -1;
+        const stamp = (n) =>
+          [Math.floor(n / 3600), Math.floor(n / 60) % 60, Math.floor(n) % 60]
+            .map((n) => String(n).padStart(2, "0"))
+            .join(":");
+        function render() {
+          const t = (clock.currentTime / 1000) % length;
+          scrub.value = t;
+          el("time").value = stamp(t) + " / " + stamp(length);
+          const i = Math.max(
+            0,
+            times.findLastIndex((v) => v <= t),
+          );
+          if (index !== i) {
+            index = i;
+            el("counter").textContent = (desk ? "VISIT " : "SCENE ") + (i + 1) + " / " + times.length;
+            if (!desk) {
+              el("title").textContent = stories[frames[i]];
+              picker.value = frames[i];
+            }
+          }
+        }
+        function seek(t) {
+          const ms = Math.max(0, Math.min(t, length - 0.005)) * 1000;
+          anim.forEach((a) => (a.currentTime = ms));
+          render();
+        }
+        function goto(i) {
+          seek(times[(i + times.length) % times.length] + 0.01);
+        }
+        el("toggle").onclick = () => {
+          playing = !playing;
+          anim.forEach((a) => (playing ? a.play() : a.pause()));
+          el("toggle").textContent = playing ? "Pause" : "Play";
+        };
+        el("next").onclick = () => goto(index + 1);
+        el("prev").onclick = () => goto(index - 1);
+        el("random").onclick = () => goto(index + 1 + Math.floor(Math.random() * (times.length - 1)));
+        picker.onchange = () => {
+          let i = frames.indexOf(picker.value, index + 1);
+          goto(i < 0 ? frames.indexOf(picker.value) : i);
+        };
+        scrub.oninput = () => seek(Number(scrub.value));
+        const start = desk ? 0 : frames.indexOf(params.get("story"));
+        goto(Math.max(0, start));
+        setInterval(() => {
+          if (playing) render();
+        }, 100);
+      });
+      film.data = desk ? "/assets/desk.svg" : "/assets/crew.svg";
+    </script>
+  </body>
+</html>
